@@ -45,7 +45,7 @@ running one supports.
 The editor's auto-install walks **this** list, so a dependency missing here is
 not installed and the project fails to link, with nothing naming the package.
 
-`docs` and `experimental` are optional. The rest are required.
+`docs`, `experimental`, `deprecated` and `replacedBy` are optional. The rest are required. A `deprecated` package (`replacedBy` names the one to use instead) is not offered by the editor; a project that has it is told what replaces it.
 
 ## Adding or updating a package
 

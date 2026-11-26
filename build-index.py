@@ -21,7 +21,9 @@ INDEX_FIELDS = ("id", "displayName", "description", "repo", "latest", "minEngine
 # Carried through when present, left out when not. "docs" is absent until a
 # package has a documentation site; "experimental" marks one published to be
 # tried rather than depended on, and the editor shows it next to the package.
-OPTIONAL_INDEX_FIELDS = ("docs", "experimental")
+# "deprecated" (with "replacedBy", the package to use instead) takes a package
+# out of the editor's list; a project that has it is told what replaces it.
+OPTIONAL_INDEX_FIELDS = ("docs", "experimental", "deprecated", "replacedBy")
 
 def main() -> int:
     entries = []

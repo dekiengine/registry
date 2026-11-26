@@ -246,7 +246,9 @@
         "deki-i2c",
         "deki-input"
       ],
-      "docs": "https://dekiengine.github.io/deki-lovyangfx-integration/"
+      "docs": "https://dekiengine.github.io/deki-lovyangfx-integration/",
+      "deprecated": true,
+      "replacedBy": "deki-display"
     },
     {
       "id": "deki-miyoo-boards",
