@@ -362,6 +362,20 @@
       "experimental": true
     },
     {
+      "id": "deki-terrain",
+      "displayName": "Terrain",
+      "description": "Ground made in the editor: heightmaps, brushes, a generator, layers of photos and holes into caves, baked so a game only loads it",
+      "repo": "dekiengine/deki-terrain",
+      "latest": "0.50.0",
+      "minEngine": "0.40.0",
+      "requires": [
+        "deki-rendering",
+        "deki-2d",
+        "deki-3d"
+      ],
+      "experimental": true
+    },
+    {
       "id": "deki-tiledmapeditor-integration",
       "displayName": "Tiled Map Editor Integration",
       "description": "Loads and renders maps authored in Tiled (.tmj) with chunk streaming",
@@ -373,6 +387,19 @@
         "deki-rendering"
       ],
       "docs": "https://dekiengine.github.io/deki-tiledmapeditor-integration/"
+    },
+    {
+      "id": "deki-trees",
+      "displayName": "Trees",
+      "description": "Trees grown from a few numbers, with no model files, drawn by deki-3d",
+      "repo": "dekiengine/deki-trees",
+      "latest": "0.50.0",
+      "minEngine": "0.40.0",
+      "requires": [
+        "deki-rendering",
+        "deki-3d"
+      ],
+      "experimental": true
     },
     {
       "id": "deki-tween",

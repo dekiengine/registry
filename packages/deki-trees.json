@@ -1,0 +1,16 @@
+{
+  "id": "deki-trees",
+  "displayName": "Trees",
+  "description": "Trees grown from a few numbers, with no model files, drawn by deki-3d",
+  "repo": "dekiengine/deki-trees",
+  "minEngine": "0.40.0",
+  "experimental": true,
+  "versions": [
+    "0.50.0"
+  ],
+  "latest": "0.50.0",
+  "requires": [
+    "deki-rendering",
+    "deki-3d"
+  ]
+}

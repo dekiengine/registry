@@ -1,0 +1,17 @@
+{
+  "id": "deki-terrain",
+  "displayName": "Terrain",
+  "description": "Ground made in the editor: heightmaps, brushes, a generator, layers of photos and holes into caves, baked so a game only loads it",
+  "repo": "dekiengine/deki-terrain",
+  "minEngine": "0.40.0",
+  "experimental": true,
+  "versions": [
+    "0.50.0"
+  ],
+  "latest": "0.50.0",
+  "requires": [
+    "deki-rendering",
+    "deki-2d",
+    "deki-3d"
+  ]
+}
