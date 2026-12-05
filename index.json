@@ -38,6 +38,7 @@
         "deki-input",
         "deki-rendering"
       ],
+      "docs": "https://dekiengine.github.io/deki-anbernic-boards/",
       "experimental": true
     },
     {
@@ -77,6 +78,7 @@
         "deki-sdcard",
         "deki-rendering"
       ],
+      "docs": "https://dekiengine.github.io/deki-clockworkpi-boards/",
       "experimental": true
     },
     {
@@ -163,6 +165,7 @@
       "latest": "0.40.0",
       "minEngine": "0.40.0",
       "requires": [],
+      "docs": "https://dekiengine.github.io/deki-gpio/",
       "experimental": true
     },
     {
@@ -190,6 +193,7 @@
         "deki-3d",
         "deki-terrain"
       ],
+      "docs": "https://dekiengine.github.io/deki-grass/",
       "experimental": true
     },
     {
@@ -233,6 +237,7 @@
         "deki-rendering",
         "deki-3d"
       ],
+      "docs": "https://dekiengine.github.io/deki-impostors/",
       "experimental": true
     },
     {
@@ -295,7 +300,8 @@
       "repo": "dekiengine/deki-lora",
       "latest": "0.50.0",
       "minEngine": "0.50.0",
-      "requires": []
+      "requires": [],
+      "docs": "https://dekiengine.github.io/deki-lora/"
     },
     {
       "id": "deki-lovyangfx-integration",
@@ -322,6 +328,7 @@
       "requires": [
         "deki-rendering"
       ],
+      "docs": "https://dekiengine.github.io/deki-mali/",
       "experimental": true
     },
     {
@@ -334,6 +341,7 @@
       "requires": [
         "deki-input"
       ],
+      "docs": "https://dekiengine.github.io/deki-miyoo-boards/",
       "experimental": true
     },
     {
@@ -367,7 +375,8 @@
       "repo": "dekiengine/deki-physics-2d",
       "latest": "0.40.0",
       "minEngine": "0.40.0",
-      "requires": []
+      "requires": [],
+      "docs": "https://dekiengine.github.io/deki-physics-2d/"
     },
     {
       "id": "deki-placement",
@@ -383,6 +392,7 @@
         "deki-terrain",
         "deki-impostors"
       ],
+      "docs": "https://dekiengine.github.io/deki-placement/",
       "experimental": true
     },
     {
@@ -398,6 +408,7 @@
         "deki-gpio",
         "deki-sdcard"
       ],
+      "docs": "https://dekiengine.github.io/deki-raspberrypi-integration/",
       "experimental": true
     },
     {
@@ -455,6 +466,7 @@
         "deki-rendering",
         "deki-3d"
       ],
+      "docs": "https://dekiengine.github.io/deki-sky/",
       "experimental": true
     },
     {
@@ -477,6 +489,7 @@
       "requires": [
         "deki-input"
       ],
+      "docs": "https://dekiengine.github.io/deki-tactility-integration/",
       "experimental": true
     },
     {
@@ -491,6 +504,7 @@
         "deki-2d",
         "deki-3d"
       ],
+      "docs": "https://dekiengine.github.io/deki-terrain/",
       "experimental": true
     },
     {
@@ -517,6 +531,7 @@
         "deki-rendering",
         "deki-3d"
       ],
+      "docs": "https://dekiengine.github.io/deki-trees/",
       "experimental": true
     },
     {

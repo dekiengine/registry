@@ -13,5 +13,6 @@
     "deki-rendering",
     "deki-2d",
     "deki-3d"
-  ]
+  ],
+  "docs": "https://dekiengine.github.io/deki-terrain/"
 }

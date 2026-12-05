@@ -13,5 +13,6 @@
     "deki-rendering",
     "deki-3d",
     "deki-terrain"
-  ]
+  ],
+  "docs": "https://dekiengine.github.io/deki-grass/"
 }

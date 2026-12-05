@@ -15,5 +15,6 @@
     "deki-3d",
     "deki-terrain",
     "deki-impostors"
-  ]
+  ],
+  "docs": "https://dekiengine.github.io/deki-placement/"
 }

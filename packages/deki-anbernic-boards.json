@@ -13,5 +13,6 @@
   "requires": [
     "deki-input",
     "deki-rendering"
-  ]
+  ],
+  "docs": "https://dekiengine.github.io/deki-anbernic-boards/"
 }

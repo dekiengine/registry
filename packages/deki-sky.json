@@ -12,5 +12,6 @@
   "requires": [
     "deki-rendering",
     "deki-3d"
-  ]
+  ],
+  "docs": "https://dekiengine.github.io/deki-sky/"
 }

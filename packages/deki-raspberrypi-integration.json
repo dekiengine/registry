@@ -14,5 +14,6 @@
     "deki-spi",
     "deki-gpio",
     "deki-sdcard"
-  ]
+  ],
+  "docs": "https://dekiengine.github.io/deki-raspberrypi-integration/"
 }

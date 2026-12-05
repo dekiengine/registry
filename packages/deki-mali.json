@@ -11,5 +11,6 @@
   "latest": "0.50.0",
   "requires": [
     "deki-rendering"
-  ]
+  ],
+  "docs": "https://dekiengine.github.io/deki-mali/"
 }

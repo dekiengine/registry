@@ -13,5 +13,6 @@
   "latest": "0.50.0",
   "requires": [
     "deki-input"
-  ]
+  ],
+  "docs": "https://dekiengine.github.io/deki-miyoo-boards/"
 }

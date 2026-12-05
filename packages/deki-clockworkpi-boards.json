@@ -18,5 +18,6 @@
     "deki-gpio",
     "deki-sdcard",
     "deki-rendering"
-  ]
+  ],
+  "docs": "https://dekiengine.github.io/deki-clockworkpi-boards/"
 }

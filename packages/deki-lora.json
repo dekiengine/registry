@@ -13,5 +13,6 @@
     "0.50.0"
   ],
   "latest": "0.50.0",
-  "requires": []
+  "requires": [],
+  "docs": "https://dekiengine.github.io/deki-lora/"
 }

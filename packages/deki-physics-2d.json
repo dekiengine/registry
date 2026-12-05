@@ -8,5 +8,6 @@
     "0.40.0"
   ],
   "latest": "0.40.0",
-  "requires": []
+  "requires": [],
+  "docs": "https://dekiengine.github.io/deki-physics-2d/"
 }
