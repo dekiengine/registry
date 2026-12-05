@@ -1,0 +1,16 @@
+{
+  "id": "deki-impostors",
+  "displayName": "Impostors",
+  "description": "Far objects drawn as one lit card baked from their mesh, with an Impostor Baker window",
+  "repo": "dekiengine/deki-impostors",
+  "minEngine": "0.50.0",
+  "experimental": true,
+  "versions": [
+    "0.50.0"
+  ],
+  "latest": "0.50.0",
+  "requires": [
+    "deki-rendering",
+    "deki-3d"
+  ]
+}

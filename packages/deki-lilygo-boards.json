@@ -3,7 +3,7 @@
   "displayName": "LilyGO Boards",
   "description": "Build targets for LilyGO boards: T-Deck and T-Deck Plus (display, touch, keyboard, trackball, SD card, GPS, LoRa) and T-Display S3 AMOLED. Builds with ESP-IDF and runs on hardware",
   "repo": "dekiengine/deki-lilygo-boards",
-  "minEngine": "0.40.0",
+  "minEngine": "0.50.0",
   "experimental": true,
   "versions": [
     "0.17.0",
@@ -15,9 +15,10 @@
     "0.20.0",
     "0.21.0",
     "0.22.0",
-    "0.40.0"
+    "0.40.0",
+    "0.50.0"
   ],
-  "latest": "0.40.0",
+  "latest": "0.50.0",
   "requires": [
     "deki-esp32-integration",
     "deki-display",
@@ -26,6 +27,8 @@
     "deki-gpio",
     "deki-sdcard",
     "deki-gps",
-    "deki-lora"
+    "deki-lora",
+    "deki-audio",
+    "deki-i2s"
   ]
 }

@@ -3,7 +3,7 @@
   "displayName": "Trees",
   "description": "Trees grown from a few numbers, with no model files, drawn by deki-3d",
   "repo": "dekiengine/deki-trees",
-  "minEngine": "0.40.0",
+  "minEngine": "0.50.0",
   "experimental": true,
   "versions": [
     "0.50.0"

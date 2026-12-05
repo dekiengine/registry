@@ -1,0 +1,19 @@
+{
+  "id": "deki-elecrow-boards",
+  "displayName": "Elecrow Boards",
+  "description": "Build targets for Elecrow boards: CrowPanel Advanced 9\" ESP32-P4",
+  "repo": "dekiengine/deki-elecrow-boards",
+  "minEngine": "0.50.0",
+  "experimental": true,
+  "versions": [
+    "0.50.0"
+  ],
+  "latest": "0.50.0",
+  "requires": [
+    "deki-esp32-integration",
+    "deki-display",
+    "deki-input",
+    "deki-i2c",
+    "deki-gpio"
+  ]
+}

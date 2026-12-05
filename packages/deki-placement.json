@@ -1,0 +1,19 @@
+{
+  "id": "deki-placement",
+  "displayName": "Placement",
+  "description": "Models laid over the Terrain with a brush, drawn in batches with levels of detail, far models and impostors",
+  "repo": "dekiengine/deki-placement",
+  "minEngine": "0.50.0",
+  "experimental": true,
+  "versions": [
+    "0.50.0"
+  ],
+  "latest": "0.50.0",
+  "requires": [
+    "deki-rendering",
+    "deki-2d",
+    "deki-3d",
+    "deki-terrain",
+    "deki-impostors"
+  ]
+}

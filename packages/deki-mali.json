@@ -1,0 +1,15 @@
+{
+  "id": "deki-mali",
+  "displayName": "Mali GPU Tools",
+  "description": "Arm Mali GPU tools: what each shader costs on a Mali GPU, from Arm's Mali Offline Compiler, and the GPU's own counters on the board",
+  "repo": "dekiengine/deki-mali",
+  "minEngine": "0.50.0",
+  "experimental": true,
+  "versions": [
+    "0.50.0"
+  ],
+  "latest": "0.50.0",
+  "requires": [
+    "deki-rendering"
+  ]
+}

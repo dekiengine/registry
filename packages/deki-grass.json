@@ -1,0 +1,17 @@
+{
+  "id": "deki-grass",
+  "displayName": "Grass",
+  "description": "Solid mesh grass round the camera on the Terrain, bent by the wind, cheap on a handheld's GPU",
+  "repo": "dekiengine/deki-grass",
+  "minEngine": "0.50.0",
+  "experimental": true,
+  "versions": [
+    "0.50.0"
+  ],
+  "latest": "0.50.0",
+  "requires": [
+    "deki-rendering",
+    "deki-3d",
+    "deki-terrain"
+  ]
+}

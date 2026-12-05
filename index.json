@@ -6,8 +6,8 @@
       "displayName": "2D",
       "description": "Sprites, text, animations, gradients, buttons, scrolling",
       "repo": "dekiengine/deki-2d",
-      "latest": "0.40.1",
-      "minEngine": "0.40.0",
+      "latest": "0.50.0",
+      "minEngine": "0.50.0",
       "requires": [
         "deki-rendering",
         "deki-input"
@@ -19,8 +19,8 @@
       "displayName": "3D",
       "description": "Software-rasterised 3D as a render pass: meshes, a perspective camera and .obj import, sharing one framebuffer with 2D",
       "repo": "dekiengine/deki-3d",
-      "latest": "0.40.0",
-      "minEngine": "0.40.0",
+      "latest": "0.50.0",
+      "minEngine": "0.50.0",
       "requires": [
         "deki-rendering"
       ],
@@ -32,8 +32,8 @@
       "displayName": "Anbernic Boards",
       "description": "Build target for the Anbernic RG40XX H: builds a game for its stock firmware and installs it on the SD card or over Wi-Fi",
       "repo": "dekiengine/deki-anbernic-boards",
-      "latest": "0.40.0",
-      "minEngine": "0.40.0",
+      "latest": "0.50.0",
+      "minEngine": "0.50.0",
       "requires": [
         "deki-input",
         "deki-rendering"
@@ -45,11 +45,9 @@
       "displayName": "Audio",
       "description": "Audio playback peripheral interface with MAX98357 (I²S) backend",
       "repo": "dekiengine/deki-audio",
-      "latest": "0.40.0",
-      "minEngine": "0.40.0",
-      "requires": [
-        "deki-i2s"
-      ],
+      "latest": "0.50.0",
+      "minEngine": "0.50.0",
+      "requires": [],
       "docs": "https://dekiengine.github.io/deki-audio/"
     },
     {
@@ -57,18 +55,37 @@
       "displayName": "BLE",
       "description": "Bluetooth Low Energy interface: scanning, advertising, GATT server, connections",
       "repo": "dekiengine/deki-ble",
-      "latest": "0.40.0",
+      "latest": "0.50.0",
       "minEngine": "0.40.0",
       "requires": [],
       "docs": "https://dekiengine.github.io/deki-ble/"
+    },
+    {
+      "id": "deki-clockworkpi-boards",
+      "displayName": "ClockworkPi Boards",
+      "description": "Build targets for ClockworkPi devices: the PicoCalc with a Raspberry Pi Pico",
+      "repo": "dekiengine/deki-clockworkpi-boards",
+      "latest": "0.50.0",
+      "minEngine": "0.50.0",
+      "requires": [
+        "deki-raspberrypi-integration",
+        "deki-display",
+        "deki-input",
+        "deki-i2c",
+        "deki-spi",
+        "deki-gpio",
+        "deki-sdcard",
+        "deki-rendering"
+      ],
+      "experimental": true
     },
     {
       "id": "deki-desktop-integration",
       "displayName": "Desktop Integration",
       "description": "Desktop platform memory and filesystem providers",
       "repo": "dekiengine/deki-desktop-integration",
-      "latest": "0.40.0",
-      "minEngine": "0.40.0",
+      "latest": "0.50.0",
+      "minEngine": "0.50.0",
       "requires": [],
       "docs": "https://dekiengine.github.io/deki-desktop-integration/"
     },
@@ -77,8 +94,8 @@
       "displayName": "Display",
       "description": "Deki's own display library: panel controllers on SPI, quad SPI or 8- and 16-bit parallel buses, touch controllers, and frames that never tear",
       "repo": "dekiengine/deki-display",
-      "latest": "0.40.0",
-      "minEngine": "0.40.0",
+      "latest": "0.50.0",
+      "minEngine": "0.50.0",
       "requires": [
         "deki-spi",
         "deki-gpio",
@@ -89,12 +106,28 @@
       "docs": "https://dekiengine.github.io/deki-display/"
     },
     {
+      "id": "deki-elecrow-boards",
+      "displayName": "Elecrow Boards",
+      "description": "Build targets for Elecrow boards: CrowPanel Advanced 9\" ESP32-P4",
+      "repo": "dekiengine/deki-elecrow-boards",
+      "latest": "0.50.0",
+      "minEngine": "0.50.0",
+      "requires": [
+        "deki-esp32-integration",
+        "deki-display",
+        "deki-input",
+        "deki-i2c",
+        "deki-gpio"
+      ],
+      "experimental": true
+    },
+    {
       "id": "deki-esp32-integration",
       "displayName": "ESP32 Integration",
       "description": "ESP32 memory, filesystem, serial, and SD card providers",
       "repo": "dekiengine/deki-esp32-integration",
-      "latest": "0.40.0",
-      "minEngine": "0.40.0",
+      "latest": "0.50.0",
+      "minEngine": "0.50.0",
       "requires": [
         "deki-wifi",
         "deki-ble",
@@ -137,7 +170,7 @@
       "displayName": "GPS",
       "description": "GPS peripheral interface and NMEA-over-UART backend",
       "repo": "dekiengine/deki-gps",
-      "latest": "0.40.0",
+      "latest": "0.50.0",
       "minEngine": "0.40.0",
       "requires": [
         "deki-http",
@@ -146,12 +179,26 @@
       "docs": "https://dekiengine.github.io/deki-gps/"
     },
     {
+      "id": "deki-grass",
+      "displayName": "Grass",
+      "description": "Solid mesh grass round the camera on the Terrain, bent by the wind, cheap on a handheld's GPU",
+      "repo": "dekiengine/deki-grass",
+      "latest": "0.50.0",
+      "minEngine": "0.50.0",
+      "requires": [
+        "deki-rendering",
+        "deki-3d",
+        "deki-terrain"
+      ],
+      "experimental": true
+    },
+    {
       "id": "deki-http",
       "displayName": "HTTP",
       "description": "HTTP client facade with WinHTTP and curl backends",
       "repo": "dekiengine/deki-http",
-      "latest": "0.40.0",
-      "minEngine": "0.40.0",
+      "latest": "0.50.0",
+      "minEngine": "0.50.0",
       "requires": [],
       "docs": "https://dekiengine.github.io/deki-http/"
     },
@@ -174,6 +221,19 @@
       "minEngine": "0.40.0",
       "requires": [],
       "docs": "https://dekiengine.github.io/deki-i2s/"
+    },
+    {
+      "id": "deki-impostors",
+      "displayName": "Impostors",
+      "description": "Far objects drawn as one lit card baked from their mesh, with an Impostor Baker window",
+      "repo": "dekiengine/deki-impostors",
+      "latest": "0.50.0",
+      "minEngine": "0.50.0",
+      "requires": [
+        "deki-rendering",
+        "deki-3d"
+      ],
+      "experimental": true
     },
     {
       "id": "deki-imu",
@@ -212,8 +272,8 @@
       "displayName": "LilyGO Boards",
       "description": "Build targets for LilyGO boards: T-Deck and T-Deck Plus (display, touch, keyboard, trackball, SD card, GPS, LoRa) and T-Display S3 AMOLED. Builds with ESP-IDF and runs on hardware",
       "repo": "dekiengine/deki-lilygo-boards",
-      "latest": "0.40.0",
-      "minEngine": "0.40.0",
+      "latest": "0.50.0",
+      "minEngine": "0.50.0",
       "requires": [
         "deki-esp32-integration",
         "deki-display",
@@ -222,7 +282,9 @@
         "deki-gpio",
         "deki-sdcard",
         "deki-gps",
-        "deki-lora"
+        "deki-lora",
+        "deki-audio",
+        "deki-i2s"
       ],
       "experimental": true
     },
@@ -231,8 +293,8 @@
       "displayName": "LoRa (SX1262)",
       "description": "LoRa radio: an SX1262 driver with a duty-cycle limit, sending and receiving packets",
       "repo": "dekiengine/deki-lora",
-      "latest": "0.40.0",
-      "minEngine": "0.40.0",
+      "latest": "0.50.0",
+      "minEngine": "0.50.0",
       "requires": []
     },
     {
@@ -240,7 +302,7 @@
       "displayName": "LovyanGFX Integration",
       "description": "LovyanGFX display and touch panel integration",
       "repo": "dekiengine/deki-lovyangfx-integration",
-      "latest": "0.40.0",
+      "latest": "0.50.0",
       "minEngine": "0.40.0",
       "requires": [
         "deki-i2c",
@@ -251,12 +313,24 @@
       "replacedBy": "deki-display"
     },
     {
+      "id": "deki-mali",
+      "displayName": "Mali GPU Tools",
+      "description": "Arm Mali GPU tools: what each shader costs on a Mali GPU, from Arm's Mali Offline Compiler, and the GPU's own counters on the board",
+      "repo": "dekiengine/deki-mali",
+      "latest": "0.50.0",
+      "minEngine": "0.50.0",
+      "requires": [
+        "deki-rendering"
+      ],
+      "experimental": true
+    },
+    {
       "id": "deki-miyoo-boards",
       "displayName": "Miyoo Boards",
       "description": "Build target for the Miyoo Mini: builds a game and installs it on the SD card, stock firmware or Onion OS. Tested on Onion",
       "repo": "dekiengine/deki-miyoo-boards",
-      "latest": "0.40.0",
-      "minEngine": "0.40.0",
+      "latest": "0.50.0",
+      "minEngine": "0.50.0",
       "requires": [
         "deki-input"
       ],
@@ -296,12 +370,43 @@
       "requires": []
     },
     {
+      "id": "deki-placement",
+      "displayName": "Placement",
+      "description": "Models laid over the Terrain with a brush, drawn in batches with levels of detail, far models and impostors",
+      "repo": "dekiengine/deki-placement",
+      "latest": "0.50.0",
+      "minEngine": "0.50.0",
+      "requires": [
+        "deki-rendering",
+        "deki-2d",
+        "deki-3d",
+        "deki-terrain",
+        "deki-impostors"
+      ],
+      "experimental": true
+    },
+    {
+      "id": "deki-raspberrypi-integration",
+      "displayName": "Raspberry Pi Integration",
+      "description": "Build targets for Raspberry Pi boards: the Pico SDK for RP2040 and RP2350 (Pico, Pico 2 and boards built on them)",
+      "repo": "dekiengine/deki-raspberrypi-integration",
+      "latest": "0.50.0",
+      "minEngine": "0.50.0",
+      "requires": [
+        "deki-i2c",
+        "deki-spi",
+        "deki-gpio",
+        "deki-sdcard"
+      ],
+      "experimental": true
+    },
+    {
       "id": "deki-rendering",
       "displayName": "Rendering",
       "description": "Core rendering system with camera and renderer components",
       "repo": "dekiengine/deki-rendering",
-      "latest": "0.40.0",
-      "minEngine": "0.40.0",
+      "latest": "0.50.0",
+      "minEngine": "0.50.0",
       "requires": [],
       "docs": "https://dekiengine.github.io/deki-rendering/"
     },
@@ -322,7 +427,7 @@
       "displayName": "SD Card",
       "description": "SD card interface: mount, card state, capacity, and filesystem access",
       "repo": "dekiengine/deki-sdcard",
-      "latest": "0.40.0",
+      "latest": "0.50.0",
       "minEngine": "0.40.0",
       "requires": [],
       "docs": "https://dekiengine.github.io/deki-sdcard/"
@@ -332,12 +437,25 @@
       "displayName": "SDL3 Integration",
       "description": "SDL3 display, input, and filesystem integration",
       "repo": "dekiengine/deki-sdl3-integration",
-      "latest": "0.40.0",
-      "minEngine": "0.40.0",
+      "latest": "0.50.0",
+      "minEngine": "0.50.0",
       "requires": [
         "deki-input"
       ],
       "docs": "https://dekiengine.github.io/deki-sdl3-integration/"
+    },
+    {
+      "id": "deki-sky",
+      "displayName": "Sky and Time of Day",
+      "description": "Sky and Time of Day: sun, moon, stars, clouds, fog and weather, and a Stylized look",
+      "repo": "dekiengine/deki-sky",
+      "latest": "0.50.0",
+      "minEngine": "0.50.0",
+      "requires": [
+        "deki-rendering",
+        "deki-3d"
+      ],
+      "experimental": true
     },
     {
       "id": "deki-spi",
@@ -354,8 +472,8 @@
       "displayName": "Tactility Integration",
       "description": "Runs a Deki game as a Tactility app. Builds and installs a device app or into the Tactility simulator. Experimental",
       "repo": "dekiengine/deki-tactility-integration",
-      "latest": "0.40.0",
-      "minEngine": "0.40.0",
+      "latest": "0.50.0",
+      "minEngine": "0.50.0",
       "requires": [
         "deki-input"
       ],
@@ -367,7 +485,7 @@
       "description": "Ground made in the editor: heightmaps, brushes, a generator, layers of photos and holes into caves, baked so a game only loads it",
       "repo": "dekiengine/deki-terrain",
       "latest": "0.50.0",
-      "minEngine": "0.40.0",
+      "minEngine": "0.50.0",
       "requires": [
         "deki-rendering",
         "deki-2d",
@@ -380,8 +498,8 @@
       "displayName": "Tiled Map Editor Integration",
       "description": "Loads and renders maps authored in Tiled (.tmj) with chunk streaming",
       "repo": "dekiengine/deki-tiledmapeditor-integration",
-      "latest": "0.40.1",
-      "minEngine": "0.40.0",
+      "latest": "0.50.0",
+      "minEngine": "0.50.0",
       "requires": [
         "deki-2d",
         "deki-rendering"
@@ -394,7 +512,7 @@
       "description": "Trees grown from a few numbers, with no model files, drawn by deki-3d",
       "repo": "dekiengine/deki-trees",
       "latest": "0.50.0",
-      "minEngine": "0.40.0",
+      "minEngine": "0.50.0",
       "requires": [
         "deki-rendering",
         "deki-3d"
@@ -426,7 +544,7 @@
       "displayName": "WiFi",
       "description": "WiFi interface: connect, disconnect, state, and access point scanning",
       "repo": "dekiengine/deki-wifi",
-      "latest": "0.40.0",
+      "latest": "0.50.0",
       "minEngine": "0.40.0",
       "requires": [],
       "docs": "https://dekiengine.github.io/deki-wifi/"
