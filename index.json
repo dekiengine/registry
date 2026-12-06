@@ -96,8 +96,8 @@
       "displayName": "Display",
       "description": "Deki's own display library: panel controllers on SPI, quad SPI or 8- and 16-bit parallel buses, touch controllers, and frames that never tear",
       "repo": "dekiengine/deki-display",
-      "latest": "0.50.0",
-      "minEngine": "0.50.0",
+      "latest": "0.50.1",
+      "minEngine": "0.50.1",
       "requires": [
         "deki-spi",
         "deki-gpio",
@@ -416,7 +416,7 @@
       "displayName": "Rendering",
       "description": "Core rendering system with camera and renderer components",
       "repo": "dekiengine/deki-rendering",
-      "latest": "0.50.0",
+      "latest": "0.50.1",
       "minEngine": "0.50.0",
       "requires": [],
       "docs": "https://dekiengine.github.io/deki-rendering/"
