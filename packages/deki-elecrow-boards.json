@@ -6,14 +6,18 @@
   "minEngine": "0.50.0",
   "experimental": true,
   "versions": [
-    "0.50.0"
+    "0.50.0",
+    "0.60.0"
   ],
-  "latest": "0.50.0",
+  "latest": "0.60.0",
   "requires": [
     "deki-esp32-integration",
     "deki-display",
     "deki-input",
     "deki-i2c",
-    "deki-gpio"
+    "deki-gpio",
+    "deki-sdcard",
+    "deki-audio",
+    "deki-i2s"
   ]
 }

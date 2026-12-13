@@ -5,9 +5,10 @@
   "repo": "dekiengine/deki-physics-2d",
   "minEngine": "0.40.0",
   "versions": [
-    "0.40.0"
+    "0.40.0",
+    "0.60.0"
   ],
-  "latest": "0.40.0",
+  "latest": "0.60.0",
   "requires": [],
   "docs": "https://dekiengine.github.io/deki-physics-2d/"
 }

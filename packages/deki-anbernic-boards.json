@@ -7,9 +7,10 @@
   "experimental": true,
   "versions": [
     "0.40.0",
-    "0.50.0"
+    "0.50.0",
+    "0.60.0"
   ],
-  "latest": "0.50.0",
+  "latest": "0.60.0",
   "requires": [
     "deki-input",
     "deki-rendering"
