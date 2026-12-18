@@ -3,7 +3,7 @@
   "displayName": "SDL3 Integration",
   "description": "SDL3 display, input, and filesystem integration",
   "repo": "dekiengine/deki-sdl3-integration",
-  "minEngine": "0.50.0",
+  "minEngine": "0.60.1",
   "versions": [
     "0.10.0",
     "0.10.1",
@@ -23,9 +23,10 @@
     "0.30.0",
     "0.40.0",
     "0.50.0",
-    "0.60.0"
+    "0.60.0",
+    "0.60.1"
   ],
-  "latest": "0.60.0",
+  "latest": "0.60.1",
   "requires": [
     "deki-input"
   ],

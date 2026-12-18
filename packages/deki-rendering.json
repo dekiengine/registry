@@ -24,9 +24,10 @@
     "0.40.0",
     "0.50.0",
     "0.50.1",
-    "0.60.0"
+    "0.60.0",
+    "0.60.1"
   ],
-  "latest": "0.60.0",
+  "latest": "0.60.1",
   "requires": [],
   "docs": "https://dekiengine.github.io/deki-rendering/"
 }
