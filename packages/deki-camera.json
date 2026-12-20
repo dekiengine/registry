@@ -1,0 +1,13 @@
+{
+  "id": "deki-camera",
+  "displayName": "Camera (abstract)",
+  "description": "Camera interface: on, off and the newest picture, with the driver in the board's platform package",
+  "repo": "dekiengine/deki-camera",
+  "minEngine": "0.70.0",
+  "versions": [
+    "0.70.0"
+  ],
+  "latest": "0.70.0",
+  "requires": [],
+  "docs": "https://dekiengine.github.io/deki-camera/"
+}

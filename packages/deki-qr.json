@@ -1,0 +1,13 @@
+{
+  "id": "deki-qr",
+  "displayName": "QR Codes",
+  "description": "QR codes: reads them from a camera's picture and makes them from text, with no library behind it",
+  "repo": "dekiengine/deki-qr",
+  "minEngine": "0.70.0",
+  "versions": [
+    "0.70.0"
+  ],
+  "latest": "0.70.0",
+  "requires": [],
+  "docs": "https://dekiengine.github.io/deki-qr/"
+}

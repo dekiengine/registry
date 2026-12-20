@@ -62,6 +62,16 @@
       "docs": "https://dekiengine.github.io/deki-ble/"
     },
     {
+      "id": "deki-camera",
+      "displayName": "Camera (abstract)",
+      "description": "Camera interface: on, off and the newest picture, with the driver in the board's platform package",
+      "repo": "dekiengine/deki-camera",
+      "latest": "0.70.0",
+      "minEngine": "0.70.0",
+      "requires": [],
+      "docs": "https://dekiengine.github.io/deki-camera/"
+    },
+    {
       "id": "deki-clockworkpi-boards",
       "displayName": "ClockworkPi Boards",
       "description": "Build targets for ClockworkPi devices: the PicoCalc with a Raspberry Pi Pico",
@@ -397,6 +407,16 @@
       ],
       "docs": "https://dekiengine.github.io/deki-placement/",
       "experimental": true
+    },
+    {
+      "id": "deki-qr",
+      "displayName": "QR Codes",
+      "description": "QR codes: reads them from a camera's picture and makes them from text, with no library behind it",
+      "repo": "dekiengine/deki-qr",
+      "latest": "0.70.0",
+      "minEngine": "0.70.0",
+      "requires": [],
+      "docs": "https://dekiengine.github.io/deki-qr/"
     },
     {
       "id": "deki-raspberrypi-integration",
