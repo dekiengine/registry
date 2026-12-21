@@ -3,7 +3,7 @@
   "displayName": "Camera (abstract)",
   "description": "Camera interface: on, off and the newest picture, with the driver in the board's platform package",
   "repo": "dekiengine/deki-camera",
-  "minEngine": "0.70.0",
+  "minEngine": "0.50.0",
   "versions": [
     "0.70.0"
   ],

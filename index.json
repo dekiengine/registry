@@ -6,8 +6,8 @@
       "displayName": "2D",
       "description": "Sprites, text, animations, gradients, buttons, scrolling",
       "repo": "dekiengine/deki-2d",
-      "latest": "0.60.1",
-      "minEngine": "0.60.1",
+      "latest": "0.70.0",
+      "minEngine": "0.70.0",
       "requires": [
         "deki-rendering",
         "deki-input"
@@ -67,7 +67,7 @@
       "description": "Camera interface: on, off and the newest picture, with the driver in the board's platform package",
       "repo": "dekiengine/deki-camera",
       "latest": "0.70.0",
-      "minEngine": "0.70.0",
+      "minEngine": "0.50.0",
       "requires": [],
       "docs": "https://dekiengine.github.io/deki-camera/"
     },
@@ -106,7 +106,7 @@
       "displayName": "Display",
       "description": "Deki's own display library: panel controllers on SPI, quad SPI or 8- and 16-bit parallel buses, touch controllers, and frames that never tear",
       "repo": "dekiengine/deki-display",
-      "latest": "0.60.0",
+      "latest": "0.70.0",
       "minEngine": "0.50.1",
       "requires": [
         "deki-spi",
@@ -122,7 +122,7 @@
       "displayName": "Elecrow Boards",
       "description": "Build targets for Elecrow boards: CrowPanel Advanced 9\" ESP32-P4",
       "repo": "dekiengine/deki-elecrow-boards",
-      "latest": "0.60.0",
+      "latest": "0.70.0",
       "minEngine": "0.50.0",
       "requires": [
         "deki-esp32-integration",
@@ -132,7 +132,8 @@
         "deki-gpio",
         "deki-sdcard",
         "deki-audio",
-        "deki-i2s"
+        "deki-i2s",
+        "deki-camera"
       ],
       "experimental": true
     },
@@ -141,7 +142,7 @@
       "displayName": "ESP32 Integration",
       "description": "ESP32 memory, filesystem, serial, and SD card providers",
       "repo": "dekiengine/deki-esp32-integration",
-      "latest": "0.60.1",
+      "latest": "0.70.0",
       "minEngine": "0.50.0",
       "requires": [
         "deki-wifi",
@@ -270,8 +271,8 @@
       "displayName": "Input",
       "description": "Input handling and collision detection",
       "repo": "dekiengine/deki-input",
-      "latest": "0.60.1",
-      "minEngine": "0.40.0",
+      "latest": "0.70.0",
+      "minEngine": "0.70.0",
       "requires": [],
       "docs": "https://dekiengine.github.io/deki-input/"
     },
@@ -414,7 +415,7 @@
       "description": "QR codes: reads them from a camera's picture and makes them from text, with no library behind it",
       "repo": "dekiengine/deki-qr",
       "latest": "0.70.0",
-      "minEngine": "0.70.0",
+      "minEngine": "0.50.0",
       "requires": [],
       "docs": "https://dekiengine.github.io/deki-qr/"
     },
@@ -439,7 +440,7 @@
       "displayName": "Rendering",
       "description": "Core rendering system with camera and renderer components",
       "repo": "dekiengine/deki-rendering",
-      "latest": "0.60.1",
+      "latest": "0.70.0",
       "minEngine": "0.50.0",
       "requires": [],
       "docs": "https://dekiengine.github.io/deki-rendering/"
@@ -471,8 +472,8 @@
       "displayName": "SDL3 Integration",
       "description": "SDL3 display, input, and filesystem integration",
       "repo": "dekiengine/deki-sdl3-integration",
-      "latest": "0.60.1",
-      "minEngine": "0.60.1",
+      "latest": "0.70.0",
+      "minEngine": "0.70.0",
       "requires": [
         "deki-input"
       ],
@@ -562,7 +563,7 @@
       "displayName": "Tween",
       "description": "Animation tweening with 30+ easing functions",
       "repo": "dekiengine/deki-tween",
-      "latest": "0.60.0",
+      "latest": "0.70.0",
       "minEngine": "0.40.0",
       "requires": [],
       "docs": "https://dekiengine.github.io/deki-tween/"
