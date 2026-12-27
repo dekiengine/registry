@@ -16,6 +16,5 @@
     "deki-gpio",
     "deki-spi",
     "deki-lora"
-  ],
-  "docs": "https://dekiengine.github.io/deki-heltec-boards/"
+  ]
 }
