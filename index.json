@@ -211,6 +211,24 @@
       "experimental": true
     },
     {
+      "id": "deki-heltec-boards",
+      "displayName": "Heltec Boards",
+      "description": "Build targets for Heltec boards: Vision Master T190",
+      "repo": "dekiengine/deki-heltec-boards",
+      "latest": "0.71.1",
+      "minEngine": "0.71.1",
+      "requires": [
+        "deki-esp32-integration",
+        "deki-display",
+        "deki-input",
+        "deki-gpio",
+        "deki-spi",
+        "deki-lora"
+      ],
+      "docs": "https://dekiengine.github.io/deki-heltec-boards/",
+      "experimental": true
+    },
+    {
       "id": "deki-http",
       "displayName": "HTTP",
       "description": "HTTP client facade with WinHTTP and curl backends",
