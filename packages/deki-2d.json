@@ -3,7 +3,7 @@
   "displayName": "2D",
   "description": "Sprites, text, animations, gradients, buttons, scrolling",
   "repo": "dekiengine/deki-2d",
-  "minEngine": "0.70.0",
+  "minEngine": "0.72.0",
   "versions": [
     "0.10.0",
     "0.10.1",
@@ -33,9 +33,10 @@
     "0.50.0",
     "0.60.0",
     "0.60.1",
-    "0.70.0"
+    "0.70.0",
+    "0.72.0"
   ],
-  "latest": "0.70.0",
+  "latest": "0.72.0",
   "requires": [
     "deki-rendering",
     "deki-input"

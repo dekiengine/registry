@@ -3,7 +3,7 @@
   "displayName": "Input",
   "description": "Input handling and collision detection",
   "repo": "dekiengine/deki-input",
-  "minEngine": "0.70.0",
+  "minEngine": "0.72.0",
   "versions": [
     "0.10.0",
     "0.11.0",
@@ -23,9 +23,10 @@
     "0.60.0",
     "0.60.1",
     "0.70.0",
-    "0.71.1"
+    "0.71.1",
+    "0.72.0"
   ],
-  "latest": "0.71.1",
+  "latest": "0.72.0",
   "requires": [],
   "docs": "https://dekiengine.github.io/deki-input/"
 }

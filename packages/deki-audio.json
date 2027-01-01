@@ -3,7 +3,7 @@
   "displayName": "Audio",
   "description": "Audio playback peripheral interface with MAX98357 (I²S) backend",
   "repo": "dekiengine/deki-audio",
-  "minEngine": "0.50.0",
+  "minEngine": "0.72.0",
   "versions": [
     "0.10.0",
     "0.11.0",
@@ -19,9 +19,10 @@
     "0.22.0",
     "0.40.0",
     "0.50.0",
-    "0.60.0"
+    "0.60.0",
+    "0.72.0"
   ],
-  "latest": "0.60.0",
+  "latest": "0.72.0",
   "requires": [],
   "docs": "https://dekiengine.github.io/deki-audio/"
 }

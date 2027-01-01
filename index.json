@@ -6,8 +6,8 @@
       "displayName": "2D",
       "description": "Sprites, text, animations, gradients, buttons, scrolling",
       "repo": "dekiengine/deki-2d",
-      "latest": "0.70.0",
-      "minEngine": "0.70.0",
+      "latest": "0.72.0",
+      "minEngine": "0.72.0",
       "requires": [
         "deki-rendering",
         "deki-input"
@@ -19,8 +19,8 @@
       "displayName": "3D",
       "description": "Software-rasterised 3D as a render pass: meshes, a perspective camera and .obj import, sharing one framebuffer with 2D",
       "repo": "dekiengine/deki-3d",
-      "latest": "0.60.0",
-      "minEngine": "0.50.0",
+      "latest": "0.72.0",
+      "minEngine": "0.72.0",
       "requires": [
         "deki-rendering"
       ],
@@ -46,8 +46,8 @@
       "displayName": "Audio",
       "description": "Audio playback peripheral interface with MAX98357 (I²S) backend",
       "repo": "dekiengine/deki-audio",
-      "latest": "0.60.0",
-      "minEngine": "0.50.0",
+      "latest": "0.72.0",
+      "minEngine": "0.72.0",
       "requires": [],
       "docs": "https://dekiengine.github.io/deki-audio/"
     },
@@ -106,8 +106,8 @@
       "displayName": "Display",
       "description": "Deki's own display library: panel controllers on SPI, quad SPI or 8- and 16-bit parallel buses, touch controllers, and frames that never tear",
       "repo": "dekiengine/deki-display",
-      "latest": "0.71.0",
-      "minEngine": "0.71.0",
+      "latest": "0.72.0",
+      "minEngine": "0.72.0",
       "requires": [
         "deki-spi",
         "deki-gpio",
@@ -142,8 +142,8 @@
       "displayName": "ESP32 Integration",
       "description": "ESP32 memory, filesystem, serial, and SD card providers",
       "repo": "dekiengine/deki-esp32-integration",
-      "latest": "0.71.0",
-      "minEngine": "0.71.0",
+      "latest": "0.72.0",
+      "minEngine": "0.72.0",
       "requires": [
         "deki-wifi",
         "deki-ble",
@@ -173,10 +173,12 @@
       "displayName": "FSM",
       "description": "Visual state machines with per-state action stacks and event-wired transitions",
       "repo": "dekiengine/deki-fsm",
-      "latest": "0.60.0",
-      "minEngine": "0.40.0",
+      "latest": "0.72.0",
+      "minEngine": "0.72.0",
       "requires": [
         "deki-nodegraph",
+        "deki-rendering",
+        "deki-input",
         "deki-2d",
         "deki-tween"
       ],
@@ -263,7 +265,7 @@
       "displayName": "I2S",
       "description": "I²S audio bus peripheral interface",
       "repo": "dekiengine/deki-i2s",
-      "latest": "0.60.0",
+      "latest": "0.72.0",
       "minEngine": "0.40.0",
       "requires": [],
       "docs": "https://dekiengine.github.io/deki-i2s/"
@@ -299,8 +301,8 @@
       "displayName": "Input",
       "description": "Input handling and collision detection",
       "repo": "dekiengine/deki-input",
-      "latest": "0.71.1",
-      "minEngine": "0.70.0",
+      "latest": "0.72.0",
+      "minEngine": "0.72.0",
       "requires": [],
       "docs": "https://dekiengine.github.io/deki-input/"
     },
@@ -391,8 +393,8 @@
       "displayName": "Node Graph",
       "description": "Generic node graph editor: canvas view, domains, undo, and node registration",
       "repo": "dekiengine/deki-nodegraph",
-      "latest": "0.60.0",
-      "minEngine": "0.40.0",
+      "latest": "0.72.0",
+      "minEngine": "0.72.0",
       "requires": [],
       "docs": "https://dekiengine.github.io/deki-nodegraph/"
     },
@@ -487,7 +489,7 @@
       "displayName": "Rendering",
       "description": "Core rendering system with camera and renderer components",
       "repo": "dekiengine/deki-rendering",
-      "latest": "0.71.0",
+      "latest": "0.72.0",
       "minEngine": "0.50.0",
       "requires": [],
       "docs": "https://dekiengine.github.io/deki-rendering/"
@@ -519,8 +521,8 @@
       "displayName": "SDL3 Integration",
       "description": "SDL3 display, input, and filesystem integration",
       "repo": "dekiengine/deki-sdl3-integration",
-      "latest": "0.70.0",
-      "minEngine": "0.70.0",
+      "latest": "0.72.0",
+      "minEngine": "0.72.0",
       "requires": [
         "deki-input"
       ],
@@ -555,7 +557,7 @@
       "displayName": "Tactility Integration",
       "description": "Runs a Deki game as a Tactility app. Builds and installs a device app or into the Tactility simulator. Experimental",
       "repo": "dekiengine/deki-tactility-integration",
-      "latest": "0.60.0",
+      "latest": "0.72.0",
       "minEngine": "0.50.0",
       "requires": [
         "deki-input"
