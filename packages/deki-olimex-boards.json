@@ -1,0 +1,22 @@
+{
+  "id": "deki-olimex-boards",
+  "displayName": "Olimex Boards",
+  "description": "Build targets for Olimex boards: ESP32-P4-PC",
+  "repo": "dekiengine/deki-olimex-boards",
+  "minEngine": "0.72.0",
+  "experimental": true,
+  "versions": [
+    "0.72.0"
+  ],
+  "latest": "0.72.0",
+  "requires": [
+    "deki-esp32-integration",
+    "deki-display",
+    "deki-input",
+    "deki-gpio",
+    "deki-i2c",
+    "deki-sdcard",
+    "deki-audio",
+    "deki-i2s"
+  ]
+}

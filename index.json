@@ -158,6 +158,17 @@
       "docs": "https://dekiengine.github.io/deki-esp32-integration/"
     },
     {
+      "id": "deki-ethernet",
+      "displayName": "Ethernet",
+      "description": "A wired network: the boot step that starts a board's Ethernet port, and its cable, address and speed for the game. The platform package supplies the driver",
+      "repo": "dekiengine/deki-ethernet",
+      "latest": "0.72.0",
+      "minEngine": "0.72.0",
+      "requires": [],
+      "docs": "https://dekiengine.github.io/deki-ethernet/",
+      "experimental": true
+    },
+    {
       "id": "deki-fsm",
       "displayName": "FSM",
       "description": "Visual state machines with per-state action stacks and event-wired transitions",
@@ -384,6 +395,25 @@
       "minEngine": "0.40.0",
       "requires": [],
       "docs": "https://dekiengine.github.io/deki-nodegraph/"
+    },
+    {
+      "id": "deki-olimex-boards",
+      "displayName": "Olimex Boards",
+      "description": "Build targets for Olimex boards: ESP32-P4-PC",
+      "repo": "dekiengine/deki-olimex-boards",
+      "latest": "0.72.0",
+      "minEngine": "0.72.0",
+      "requires": [
+        "deki-esp32-integration",
+        "deki-display",
+        "deki-input",
+        "deki-gpio",
+        "deki-i2c",
+        "deki-sdcard",
+        "deki-audio",
+        "deki-i2s"
+      ],
+      "experimental": true
     },
     {
       "id": "deki-particles",
