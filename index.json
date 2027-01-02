@@ -301,7 +301,7 @@
       "displayName": "Input",
       "description": "Input handling and collision detection",
       "repo": "dekiengine/deki-input",
-      "latest": "0.72.0",
+      "latest": "0.72.1",
       "minEngine": "0.72.0",
       "requires": [],
       "docs": "https://dekiengine.github.io/deki-input/"
@@ -521,7 +521,7 @@
       "displayName": "SDL3 Integration",
       "description": "SDL3 display, input, and filesystem integration",
       "repo": "dekiengine/deki-sdl3-integration",
-      "latest": "0.72.2",
+      "latest": "0.72.3",
       "minEngine": "0.72.0",
       "requires": [
         "deki-input"
